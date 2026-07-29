@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Matheus Dias</h1>
 <h3 align="center">Student and developer!</h3>
 
-- 🔭 I’m currently working on [Viasoft](https://viasoft.com.br/)
+- 🔭 I’m currently open to work
 
 - 🌱 I’m currently learning **React**
 
