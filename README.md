@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently open to work
 
-- 💪 know about my projects on [Portifolio]([https://diasz1m.github.io/portifolio/](https://portifolio-diasz.vercel.app/))
+- 💪 know about my projects on [Portifolio](https://portifolio-diasz.vercel.app/)
 
 - 🌱 I’m currently learning **React**
 
